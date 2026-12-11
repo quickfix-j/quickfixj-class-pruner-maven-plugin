@@ -48,7 +48,7 @@
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 		<maven.compiler.source>8</maven.compiler.source>
 		<maven.compiler.target>8</maven.compiler.target>
-		<maven.version>3.10.2</maven.version>
+		<maven.version>3.10.3</maven.version>
 		<maven-plugin-tools.version>3.16.0</maven-plugin-tools.version>
 		<file-management.version>3.2.0</file-management.version>
 		<junit.jupiter.version>5.14.4</junit.jupiter.version>
